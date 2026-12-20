@@ -30,7 +30,7 @@
     <raml-module-builder.version>36.0.1</raml-module-builder.version>
     <folio-kafka-wrapper.version>4.1.0-SNAPSHOT</folio-kafka-wrapper.version>
     <mod-inventory-storage-dto.version>30.1.0-SNAPSHOT</mod-inventory-storage-dto.version>
-    <vertx.version>5.2.4</vertx.version>
+    <vertx.version>5.2.5</vertx.version>
     <marc4j.version>2.9.8</marc4j.version>
     <maven-model.version>3.10.3</maven-model.version>
     <commons-io.version>2.22.0</commons-io.version>
